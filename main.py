@@ -13,8 +13,8 @@ client = Client(account_sid, auth_token)
 
 
 parameters = {
-    "lat": 3.0,
-    "lon": 79.1,
+    "lat": 6.5244,
+    "lon": 3.3792,
     "appid": owm_api_key,
     "cnt": 4,
 }
